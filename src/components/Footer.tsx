@@ -42,7 +42,16 @@ export default function Footer() {
             <a href="https://data-facil.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">DataFacil</a>
             <a href="https://valida-facil.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">ValidaFacil</a>
             <a href="https://cores-facil.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">CoresFacil</a>
+            <a href="https://jogos-facil.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">JogosFacil</a>
+            <a href="https://desconto-facil.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">DescontoFacil</a>
+            <a href="https://mapa-facil-bym.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">MapaFacil</a>
+            <a href="https://timer-facil.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">TimerFacil</a>
+            <a href="https://audio-facil.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">AudioFacil</a>
             <a href="https://curriculo-facil-36r.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">CurriculoFacil</a>
+            <a href="https://gerador-facil.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">GeradorFacil</a>
+            <a href="https://nota-facil-6q5.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">NotaFacil</a>
+            <a href="https://imagem-facil.pages.dev" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">ImagemFacil</a>
+            <a href="https://legenda-facil-kp2vwf7lg-inaels-projects-f2dcb9b7.vercel.app" target="_blank" rel="noopener" className="text-gray-400 hover:text-primary-400 text-xs">LegendaFacil</a>
           </div>
         </div>
         <p className="text-center text-xs text-gray-500 mt-6">SorteioFacil - Ferramentas de sorteio gratuitas e online.</p>
