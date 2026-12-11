@@ -161,7 +161,7 @@ export default function Post() {
           </h3>
           <div className="flex flex-wrap gap-2">
             <a
-              href="https://calcula-facil-ckd.pages.dev"
+              href="https://calcula.itbooster.com.br"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3 py-1 bg-white rounded-full border text-sm hover:bg-gray-50"
@@ -169,7 +169,7 @@ export default function Post() {
               Calcula Facil
             </a>
             <a
-              href="https://texto-facil-9h3.pages.dev"
+              href="https://texto.itbooster.com.br"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3 py-1 bg-white rounded-full border text-sm hover:bg-gray-50"
@@ -177,7 +177,7 @@ export default function Post() {
               Texto Facil
             </a>
             <a
-              href="https://cores-facil.pages.dev"
+              href="https://cores.itbooster.com.br"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3 py-1 bg-white rounded-full border text-sm hover:bg-gray-50"
@@ -185,7 +185,7 @@ export default function Post() {
               Cores Facil
             </a>
             <a
-              href="https://jogos-facil.pages.dev"
+              href="https://jogos.itbooster.com.br"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3 py-1 bg-white rounded-full border text-sm hover:bg-gray-50"

@@ -150,7 +150,7 @@ export default function Post() {
           </h3>
           <div className="flex flex-wrap gap-2">
             <a
-              href="https://texto-facil-9h3.pages.dev"
+              href="https://texto.itbooster.com.br"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3 py-1 bg-white rounded-full border text-sm hover:bg-gray-50"
@@ -158,7 +158,7 @@ export default function Post() {
               Texto Facil
             </a>
             <a
-              href="https://imagem-facil.pages.dev"
+              href="https://imagem.itbooster.com.br"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3 py-1 bg-white rounded-full border text-sm hover:bg-gray-50"
@@ -166,7 +166,7 @@ export default function Post() {
               Imagem Facil
             </a>
             <a
-              href="https://gerador-facil.pages.dev"
+              href="https://gerador.itbooster.com.br"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3 py-1 bg-white rounded-full border text-sm hover:bg-gray-50"
@@ -174,7 +174,7 @@ export default function Post() {
               Gerador Facil
             </a>
             <a
-              href="https://timer-facil.pages.dev"
+              href="https://timer.itbooster.com.br"
               target="_blank"
               rel="noopener noreferrer"
               className="px-3 py-1 bg-white rounded-full border text-sm hover:bg-gray-50"

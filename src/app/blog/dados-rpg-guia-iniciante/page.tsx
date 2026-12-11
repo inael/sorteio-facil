@@ -37,13 +37,13 @@ export default function Post() {
         <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
           <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
           <div className="flex flex-wrap gap-2">
-            <a href="https://gerador-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+            <a href="https://gerador.itbooster.com.br" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
               GeradorFacil <span className="text-gray-400">- Geradores online</span>
             </a>
-            <a href="https://jogos-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+            <a href="https://jogos.itbooster.com.br" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
               JogosFacil <span className="text-gray-400">- Jogos online gratis</span>
             </a>
-            <a href="https://calcula-facil-ckd.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+            <a href="https://calcula.itbooster.com.br" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
               CalculaFacil <span className="text-gray-400">- Calculadoras financeiras</span>
             </a>
           </div>
