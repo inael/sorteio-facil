@@ -25,6 +25,22 @@ export default function Post() {
         <h2>6. Amigo secreto remoto</h2>
         <p>Para grupos que nao podem se encontrar presencialmente, combine envio por correio com revelacao por videochamada. Use nosso sorteio online para garantir o sigilo e marque um horario para todos abrirem os presentes juntos na camera.</p>
         <p>Faca seu sorteio agora com nosso <a href="/amigo-secreto">Amigo Secreto Online</a>. Gratuito e sem cadastro.</p>
+      
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://gerador-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              GeradorFacil <span className="text-gray-400">- Geradores online</span>
+            </a>
+            <a href="https://jogos-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              JogosFacil <span className="text-gray-400">- Jogos online gratis</span>
+            </a>
+            <a href="https://calcula-facil-ckd.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              CalculaFacil <span className="text-gray-400">- Calculadoras financeiras</span>
+            </a>
+          </div>
+        </div>
       </article>
     </div>
   )

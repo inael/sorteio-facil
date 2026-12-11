@@ -32,6 +32,22 @@ export default function Post() {
         <p>Dados fisicos sao parte da experiencia tatil do RPG. Mas dados virtuais sao praticos para sessoes online, jogos rapidos ou quando voce esqueceu o kit. Use nosso <a href="/dado">Dado Online</a> que suporta D4 a D20 com multiplos dados e soma automatica. Gratuito e sem cadastro.</p>
         <h2>Dica para iniciantes</h2>
         <p>Nao precisa comprar todos os dados de uma vez. Um kit basico de 7 dados custa R$15-30. Para comecar, basta um D20 e 2-3 D6. O restante o mestre pode emprestar ou voce pode usar dados virtuais. O importante e se divertir na mesa.</p>
+      
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-primary-50 rounded-xl border border-primary-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://gerador-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              GeradorFacil <span className="text-gray-400">- Geradores online</span>
+            </a>
+            <a href="https://jogos-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              JogosFacil <span className="text-gray-400">- Jogos online gratis</span>
+            </a>
+            <a href="https://calcula-facil-ckd.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-primary-600 hover:underline transition-colors">
+              CalculaFacil <span className="text-gray-400">- Calculadoras financeiras</span>
+            </a>
+          </div>
+        </div>
       </article>
     </div>
   )
