@@ -4,6 +4,8 @@ import Breadcrumbs from '@/components/Breadcrumbs'
 import MultiAd from '@/components/MultiAd'
 export const metadata: Metadata = { title: 'Blog - Dicas de Sorteios e Jogos | SorteioFacil', description: 'Artigos sobre sorteios, amigo secreto, jogos de tabuleiro e RPG.' }
 const posts = [
+  { slug: 'como-fazer-sorteio-instagram-justo', title: 'Como Fazer Sorteio no Instagram Justo e Transparente', desc: 'Passo a passo para fazer sorteios no Instagram de forma justa, dentro das regras e com ferramenta gratuita.' },
+  { slug: 'sorteio-amigo-secreto-online-gratis', title: 'Amigo Secreto Online Gratis: Como Fazer o Sorteio pela Internet', desc: 'Faca seu amigo secreto online gratis. Sorteio automatico, sem app, funciona no celular.' },
   { slug: 'como-organizar-amigo-secreto', title: 'Como Organizar um Amigo Secreto Perfeito', desc: 'Guia completo para organizar amigo secreto em familia, empresa ou amigos.' },
   { slug: 'jogos-sorteio-sala-aula', title: '10 Jogos de Sorteio para Sala de Aula', desc: 'Ideias criativas usando sorteios para engajar alunos em atividades.' },
   { slug: 'dados-rpg-guia-iniciante', title: 'Dados de RPG: Guia para Iniciantes', desc: 'Entenda os dados D4 a D20 e quando usar cada um em jogos de RPG.' },
