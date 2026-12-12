@@ -16,7 +16,7 @@ export default function Privacidade() {
         <p>Nao compartilhamos dados com terceiros. Os unicos servicos externos sao Google AdSense e Google Analytics.</p>
         <h2>4. LGPD</h2>
         <p>Em conformidade com a LGPD. Como nao armazenamos dados pessoais, basta limpar o cache do navegador para remover qualquer informacao local.</p>
-        <p>Contato: <strong>contato@sorteiofacil.com.br</strong></p>
+        <p>Contato: <strong>contato@sorteio.itbooster.com.br</strong></p>
       </div>
     </div>
   )

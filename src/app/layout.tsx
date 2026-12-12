@@ -9,15 +9,15 @@ const inter = Inter({ subsets: ['latin'] })
 export const metadata: Metadata = {
   title: { default: 'SorteioFacil - Sorteios Online Gratis e Sem Cadastro', template: '%s | SorteioFacil' },
   description: 'Ferramentas de sorteio gratuitas: sorteio de nomes, amigo secreto, numero aleatorio, roleta, cara ou coroa e dado online. Sem cadastro.',
-  metadataBase: new URL('https://sorteiofacil.com.br'),
+  metadataBase: new URL('https://sorteio.itbooster.com.br'),
   openGraph: { type: 'website', locale: 'pt_BR', siteName: 'SorteioFacil', images: [{ url: '/og-image.png', width: 1200, height: 630 }] },
   twitter: { card: 'summary_large_image' },
-  alternates: { languages: { 'pt-BR': '/' } },
+  alternates: { canonical: '/', languages: { 'pt-BR': '/' } },
   other: { 'theme-color': '#f43f5e' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const orgJsonLd = { '@context': 'https://schema.org', '@type': 'Organization', name: 'SorteioFacil', url: 'https://sorteiofacil.com.br' }
+  const orgJsonLd = { '@context': 'https://schema.org', '@type': 'Organization', name: 'SorteioFacil', url: 'https://sorteio.itbooster.com.br' }
   return (
     <html lang="pt-BR">
       <head>

@@ -18,7 +18,7 @@ export default function Termos() {
         <p>O SorteioFacil nao se responsabiliza por decisoes tomadas com base nos sorteios realizados. Os resultados sao aleatorios e nao tem valor legal.</p>
         <h2>5. Publicidade</h2>
         <p>O site exibe anuncios do Google AdSense para financiar a operacao.</p>
-        <p>Contato: <strong>contato@sorteiofacil.com.br</strong></p>
+        <p>Contato: <strong>contato@sorteio.itbooster.com.br</strong></p>
       </div>
     </div>
   )

@@ -21,7 +21,7 @@ export default function Sobre() {
         <p>Todos os sorteios usam crypto.getRandomValues, a mesma API usada em criptografia, garantindo resultados verdadeiramente aleatorios e nao reproduziveis.</p>
         <h2>Privacidade</h2>
         <p>Nenhum dado e enviado para servidores. Todo processamento acontece no seu navegador.</p>
-        <p>Contato: <strong>contato@sorteiofacil.com.br</strong></p>
+        <p>Contato: <strong>contato@sorteio.itbooster.com.br</strong></p>
       </div>
     </div>
   )

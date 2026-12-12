@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 }
 
 export default function Page() {
-  const webAppJsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Sorteio de Nomes Online', url: 'https://sorteiofacil.com.br/sorteio-nomes', applicationCategory: 'UtilityApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
+  const webAppJsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Sorteio de Nomes Online', url: 'https://sorteio.itbooster.com.br/sorteio-nomes', applicationCategory: 'UtilityApplication', operatingSystem: 'Web', offers: { '@type': 'Offer', price: '0', priceCurrency: 'BRL' } }
   return (
     <div className="max-w-4xl mx-auto px-4 py-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppJsonLd) }} />

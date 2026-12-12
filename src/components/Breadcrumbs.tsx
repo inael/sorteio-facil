@@ -7,7 +7,7 @@ export default function Breadcrumbs({ items }: { items: Item[] }) {
     itemListElement: items.map((item, i) => ({
       '@type': 'ListItem', position: i + 1,
       name: item.label,
-      ...(item.href ? { item: 'https://sorteiofacil.com.br' + item.href } : {}),
+      ...(item.href ? { item: 'https://sorteio.itbooster.com.br' + item.href } : {}),
     })),
   }
   return (

@@ -3,4 +3,4 @@ Allow: /
 Disallow: /_next/
 Disallow: /api/
 
-Sitemap: https://sorteiofacil.com.br/sitemap.xml
+Sitemap: https://sorteio.itbooster.com.br/sitemap.xml

@@ -128,7 +128,7 @@ export default function Post() {
         <blockquote>
           SORTEIO! Estamos sorteando [premio]! Para participar: 1) Siga nosso
           perfil 2) Curta este post 3) Marque 2 amigos nos comentarios. Sorteio
-          dia [data] ao vivo nos Stories usando sorteiofacil.com.br. O ganhador
+          dia [data] ao vivo nos Stories usando sorteio.itbooster.com.br. O ganhador
           tera 48h para responder. Esta promocao nao possui qualquer relacao com
           o Instagram.
         </blockquote>
