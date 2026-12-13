@@ -20,7 +20,7 @@ export default function Header() {
             <Link key={t.href} href={t.href} className="rounded-lg px-3 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-gray-50 transition-colors">{t.label}</Link>
           ))}
           <Link href="/blog" className="rounded-lg px-3 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-gray-50 transition-colors">Blog</Link>
-          <Link href="/sorteio-nomes" className="ml-2 rounded-xl bg-gradient-to-r from-pink-600 to-rose-600 px-4 py-2 text-sm font-medium text-white shadow-md hover:shadow-lg transition-all">Sortear Agora</Link>
+          <Link href="/sorteio-nomes" className="ml-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-600 px-4 py-2 text-sm font-medium text-white shadow-md hover:shadow-lg transition-all">Sortear Agora</Link>
         </nav>
         <button onClick={() => setOpen(!open)} className="md:hidden text-gray-600 p-2 rounded-lg hover:bg-gray-50">
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={open ? 'M6 18L18 6M6 6l12 12' : 'M4 6h16M4 12h16M4 18h16'} /></svg>
