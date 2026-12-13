@@ -27,7 +27,7 @@ export default function CaraCoroaClient() {
     <div className="space-y-6">
       <div className="flex flex-col items-center bg-white p-8 rounded-xl border border-gray-100 shadow-sm">
         <button onClick={flip} disabled={flipping} className="relative w-40 h-40 rounded-full cursor-pointer focus:outline-none" style={{ perspective: '400px' }}>
-          <div className={`w-full h-full rounded-full flex items-center justify-center text-white font-bold text-2xl transition-transform duration-1000 ${flipping ? 'animate-spin' : ''}`} style={{ backgroundColor: result === 'coroa' ? '#f59e0b' : '#f43f5e', transformStyle: 'preserve-3d' }}>
+          <div className={`w-full h-full rounded-full flex items-center justify-center text-white font-bold text-2xl transition-transform duration-1000 ${flipping ? 'animate-spin' : ''}`} style={{ backgroundColor: result === 'coroa' ? '#d946ef' : '#9333ea', transformStyle: 'preserve-3d' }}>
             {flipping ? '...' : result ? (result === 'cara' ? 'CARA' : 'COROA') : 'JOGAR'}
           </div>
         </button>
