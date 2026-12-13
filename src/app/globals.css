@@ -1,3 +1,18 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: #fce7f3;
+  color: #831843;
+}
+
+*:focus-visible {
+  outline: 2px solid #ec4899;
+  outline-offset: 2px;
+}

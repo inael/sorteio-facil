@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', locale: 'pt_BR', siteName: 'SorteioFacil', images: [{ url: '/og-image.png', width: 1200, height: 630 }] },
   twitter: { card: 'summary_large_image' },
   alternates: { canonical: '/', languages: { 'pt-BR': '/' } },
-  other: { 'theme-color': '#f43f5e' },
+  other: { 'theme-color': '#db2777' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6549371812887411" crossOrigin="anonymous" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }} />
       </head>
-      <body className={`${inter.className} bg-gray-50 text-gray-800 min-h-screen flex flex-col`}>
+      <body className={`${inter.className} bg-white text-gray-800 min-h-screen flex flex-col`}>
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
