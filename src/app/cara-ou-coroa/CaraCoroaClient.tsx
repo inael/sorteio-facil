@@ -42,7 +42,7 @@ export default function CaraCoroaClient() {
           </div>
           <div className="flex flex-wrap gap-1">
             {history.map((h, i) => (
-              <span key={i} className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold text-white ${h === 'cara' ? 'bg-primary-500' : 'bg-amber-500'}`}>{h === 'cara' ? 'C' : 'K'}</span>
+              <span key={i} className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold text-white ${h === 'cara' ? 'bg-purple-600' : 'bg-fuchsia-500'}`}>{h === 'cara' ? 'C' : 'K'}</span>
             ))}
           </div>
         </div>
