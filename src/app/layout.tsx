@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image' },
   alternates: { canonical: '/', languages: { 'pt-BR': '/' } },
   other: { 'theme-color': '#9333ea' },
+  icons: { icon: '/favicon.svg' },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
